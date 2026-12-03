@@ -22,7 +22,7 @@ layout: bib
 
 <a href="https://arxiv.org/abs/2604.21888" title="arXiv">Molnar, A., Pohoata, C., Zheng, M., *Kneser Graphs of Triangulations are Hamiltonian*. *Submitted.*</a>
 
-<a href="https://arxiv.org/abs/2510.27689" title="arXiv">Molnar, A., Pohoata, C., Zheng, M., Zhu, D. G., *A Lovász-Kneser theorem for triangulations*. *Submitted.*</a> *(<a href="https://gilkalai.wordpress.com/2026/02/03/updates-and-plans-v-from-boise-to-tel-aviv-ceasefire-my-70th-birthday-nostalgia-problems-outrageous-conjectures-quantum-and-ai/" title="Gil Kalai's shoutout"></a>, <a href="https://combcon.github.io/slides/MZ-poster.pdf" title="poster"></a>)*
+<a href="https://arxiv.org/abs/2510.27689" title="arXiv">Molnar, A., Pohoata, C., Zheng, M., Zhu, D. G., *A Lovász-Kneser theorem for triangulations*. *Submitted.*</a> *(*<a href="https://gilkalai.wordpress.com/2026/02/03/updates-and-plans-v-from-boise-to-tel-aviv-ceasefire-my-70th-birthday-nostalgia-problems-outrageous-conjectures-quantum-and-ai/" title="Gil Kalai's shoutout">*Gil Kalai's shoutout*</a>, <a href="https://combcon.github.io/slides/MZ-poster.pdf" title="poster">*poster for CombCon 2026*</a>*)*
 
 <h3>Other works not intended for publication &#172;</h3>
 
